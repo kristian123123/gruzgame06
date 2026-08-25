@@ -14,7 +14,7 @@ Base App mini app for **kitasit** (Next.js + wagmi + Farcaster Mini App SDK).
 All onchain settings: `lib/contracts/gruzgame06Onchain.ts`
 
 **Vercel:** no dashboard env required. Public URL is taken from `VERCEL_PROJECT_PRODUCTION_URL` / `VERCEL_URL` via `lib/siteUrl.ts`.
-
+c
 **Wallets (browser):** Rabby, MetaMask, WalletConnect, Base passkey (`lib/wagmiConfigs.ts`).  
 **Base App:** auto-connect via `farcasterMiniApp` + `WalletAutoConnect.tsx`.
 
